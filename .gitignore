@@ -1,0 +1,9 @@
+node_modules/
+.quarto/
+dist/
+.DS_Store
+*.log
+
+# Rendered PDFs — ignored by default, but keep the reference sample checked in.
+samples/*.pdf
+!samples/demo.pdf

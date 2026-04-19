@@ -1,0 +1,32 @@
+color:
+  palette:
+    ink: "#1A1A1A"
+    paper: "#FFFFFF"
+    accent: "#A51C30"
+    muted: "#6B6B6B"
+    hairline: "#E2E2E2"
+    surface: "#F7F7F5"
+  foreground: ink
+  background: paper
+  primary: accent
+
+typography:
+  fonts:
+    - family: Inter
+      source: google
+    - family: IBM Plex Mono
+      source: google
+  base:
+    family: Inter
+    size: 10pt
+    line-height: 1.55
+  headings:
+    family: Inter
+    weight: 600
+  monospace:
+    family: IBM Plex Mono
+
+meta:
+  prepared-by:
+    name: Kristian Kostadinov
+    email: kristian@fasttrack-europe.com

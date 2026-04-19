@@ -1,0 +1,27 @@
+{
+  "name": "pdf-md-texts",
+  "version": "0.1.0",
+  "description": "AI-Markdown to enterprise-grade PDF pipeline (remark + Quarto + Typst).",
+  "type": "module",
+  "bin": {
+    "make-pdf": "bin/make-pdf.mjs"
+  },
+  "scripts": {
+    "demo": "node bin/make-pdf.mjs samples/demo.md"
+  },
+  "dependencies": {
+    "js-yaml": "^4.1.1",
+    "remark-frontmatter": "^5.0.0",
+    "remark-gfm": "^4.0.0",
+    "remark-normalize-headings": "^4.0.0",
+    "remark-parse": "^11.0.0",
+    "remark-smartypants": "^3.0.2",
+    "remark-squeeze-paragraphs": "^6.0.0",
+    "remark-stringify": "^11.0.0",
+    "unified": "^11.0.5",
+    "unist-util-visit": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

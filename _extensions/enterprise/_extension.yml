@@ -1,0 +1,15 @@
+title: Enterprise PDF
+author: pdf-md-texts
+version: 0.1.0
+contributes:
+  formats:
+    typst:
+      template: template.typ
+      toc: false
+      papersize: us-letter
+      margin:
+        x: 1.25in
+        y: 1.25in
+      fontsize: 10pt
+      section-numbering: ""
+      highlight-style: none
